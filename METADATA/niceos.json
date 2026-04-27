@@ -1,0 +1,110 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-sub-install:perl-sub-install:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "make",
+      "perl",
+      "perl(B)",
+      "perl(Carp)",
+      "perl(ExtUtils::MakeMaker) >= 6.78",
+      "perl(Scalar::Util)",
+      "perl(Test::More) >= 0.88",
+      "perl(strict)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(B)",
+      "perl(Carp)",
+      "perl(Scalar::Util)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Sub-Install@0.929-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "8c248a89da02bdc22ec5d3229c30beb0103ce5ca8707b03f06fdbb2a69e245de",
+  "metadata_format": 2,
+  "package_dir": "perl-Sub-Install",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Sub-Install.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Sub-Install-0.929.tar.gz",
+        "gost12": "34d736e86bf8f64f58eeab38b421909fd8d79a61117f0387c0c63f15d11f2806",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Sub-Install-0.929.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Sub-Install-0.929.tar.gz",
+        "sha256": "80b1e281d8cd3b2b31dac711f5c8a1657a87cd80bbe69af3924bcbeb4e5db077",
+        "size": 21122,
+        "token": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Sub-Install-0.929.tar.gz",
+        "wanted": "Sub-Install-0.929.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.929-1",
+    "gost12": "89bc94c8e200a5fa956dd7c410eece9a94cc44042c547601d5b06d444058f8b4",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Sub-Install",
+    "preprocessed_sha256": "61fd87e60b7de2327411c90ae16fb70a49e7ee365b31419e133a31a466b4c29d",
+    "release": "1",
+    "sha256": "e73b647bb25bc2e28dfa349c8a592a2f0e41146ff26a8a34c85e362122c6ad0b",
+    "summary": "Install subroutines into packages easily",
+    "url": "https://metacpan.org/release/Sub-Install",
+    "version": "0.929"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

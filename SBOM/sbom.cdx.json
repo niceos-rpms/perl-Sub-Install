@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Sub-Install"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Sub-Install",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Sub-Install"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.929-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e73b647bb25bc2e28dfa349c8a592a2f0e41146ff26a8a34c85e362122c6ad0b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8c248a89da02bdc22ec5d3229c30beb0103ce5ca8707b03f06fdbb2a69e245de"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Sub-Install@0.929-1",
+      "type": "library",
+      "version": "0.929-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "80b1e281d8cd3b2b31dac711f5c8a1657a87cd80bbe69af3924bcbeb4e5db077"
+        }
+      ],
+      "name": "Sub-Install-0.929.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Sub-Install-0.929.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Sub-Install-0.929.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Sub-Install"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Sub-Install",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Sub-Install"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.929-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "e73b647bb25bc2e28dfa349c8a592a2f0e41146ff26a8a34c85e362122c6ad0b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8c248a89da02bdc22ec5d3229c30beb0103ce5ca8707b03f06fdbb2a69e245de"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Sub-Install@0.929-1",
+      "type": "library",
+      "version": "0.929-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

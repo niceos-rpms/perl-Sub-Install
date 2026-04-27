@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Sub-Install-0.929.tar.gz",
+      "gost12": "34d736e86bf8f64f58eeab38b421909fd8d79a61117f0387c0c63f15d11f2806",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Sub-Install-0.929.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Sub-Install-0.929.tar.gz",
+      "sha256": "80b1e281d8cd3b2b31dac711f5c8a1657a87cd80bbe69af3924bcbeb4e5db077",
+      "size": 21122,
+      "token": "https://cpan.metacpan.org/authors/id/R/RJ/RJBS/Sub-Install-0.929.tar.gz",
+      "wanted": "Sub-Install-0.929.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Sub-Install",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.929-1",
+    "name": "perl-Sub-Install",
+    "release": "1",
+    "version": "0.929"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Sub-Install.spec",
+    "gost12": "89bc94c8e200a5fa956dd7c410eece9a94cc44042c547601d5b06d444058f8b4",
+    "preprocessed_sha256": "61fd87e60b7de2327411c90ae16fb70a49e7ee365b31419e133a31a466b4c29d",
+    "sha256": "e73b647bb25bc2e28dfa349c8a592a2f0e41146ff26a8a34c85e362122c6ad0b"
+  }
+}
